@@ -27,7 +27,7 @@
 <h3 dir="ltr" style="text-align: justify;"><span>Exposiciones ambientales</span></h3>
 <p style="text-align: justify;" dir="ltr"><span>El entorno en el que vives tambi&eacute;n afecta tu edad biol&oacute;gica. La exposici&oacute;n prolongada a contaminantes, toxinas o rayos ultravioleta (UV) puede acelerar el envejecimiento de la piel y los &oacute;rganos internos.</span></p>
 <p style="text-align: justify;" dir="ltr"><span></span></p>
-<p dir="ltr"><span><img src="https://mconverter.eu/images/files_and_formats_to_convert_with_online_converter/online-converter-trends.webp" border="0" alt="" width="500" height="1280" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span><img src="https://mconverter.eu/images/files_and_formats_to_convert_with_online_converter/online-converter-trends.webp" border="0" alt="" width="450" height="300" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
 <p dir="ltr"><span></span></p>
 <h2 dir="ltr" style="text-align: justify;"><span>&iquest;Por qu&eacute; es importante la diferencia entre edad cronol&oacute;gica y biol&oacute;gica?</span></h2>
 <p style="text-align: justify;" dir="ltr"><span>Comprender la diferencia entre la edad cronol&oacute;gica y la biol&oacute;gica es esencial porque le ayuda a tener una idea m&aacute;s clara de su salud general. Si bien no puedes detener el tiempo y</span><a href="https://www.allonlineconverter.pro/es/chronological-age-calculator"><span> </span><strong>calcular edad cronologica</strong></a><span> Con precisi&oacute;n, puedes influir en tu edad biol&oacute;gica a trav&eacute;s de las decisiones que tomas a diario.</span></p>
